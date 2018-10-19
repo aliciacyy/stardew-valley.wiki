@@ -8,5 +8,5 @@
 
 ### Publish
 
-`ng build --prod --base-href https://aliciacyy.github.io/stardew-valley/`
+`ng build --prod --base-href https://aaaaaaa.github.io/stardew-valley/`
 `ngh --branch=master`
